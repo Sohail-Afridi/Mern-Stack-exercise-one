@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Daily Tasks</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+   
+  </head>
+  </head>
+  <body class="h-screen flex items-center bg-gray-100 flex-col">
+    <header>
+      <h1 class="text-2xl font-bold uppercase">My Daily Tasks</h1>
+      <h3 class="font-bold text-xl">Add New Lists</h3>
+    </header>
+    <main>
+      <section aria-labelledby="add-task-heading" class="ListSection ">
+        <fieldset  class="border border-gray-600 rounded-lg p-4">
+          <legend class="p-2 text-sm font-bold ">New Tasks List</legend>
+          <form action="#" method="post" class="flex items-start justify-center flex-col gap-4">
+            <div class="titleInput">
+              <label for=""> Task Title: </label>
+              <input type="text" class="border border-xl border-black ml-2.5" />
+            </div>
+            <div class="dateInput">
+              <label for="">Due Data: </label>
+              <input type="date" name="date" id="duedate" class="border border-xl border-black ml-2" />
+            </div>
+            <div class="priorityInput"> Priority:
+              <select name="dropdown" id="dropdown" class="border border-xl border-black ml-6">
+               
+                <option value="">Low</option>
+                <option value="">Medium</option>
+                <option value="">High</option>
+              </select>
+            </div>
+            <button class="addTask border border-2xl border-black p-2 rounded-2xl mt-4 bg-gray-300 hover:bg-gray-400">Add Task</button>
+          </form>
+        </fieldset>
+      </section>
+
+      <section class="itemsList mt-6 w-full"><h3 class="font-bold text-xl mb-4">
+        List Of the Items
+      </h3>
+      <button class="border border-2xl border-black p-2 rounded-2xl bg-gray-300 hover:bg-gray-400">All</button>
+      <button class="border border-2xl border-black p-2 rounded-2xl bg-red-900 text-white hover:bg-red-400">Delete</button>
+      <button class="border border-2xl border-black p-2 rounded-2xl bg-green-900 text-white hover:bg-green-600">Complete</button>
+
+      <div class="FiveList">
+        <ol class="mt-6">
+            <li><input type="checkbox">
+            <label for="">Trip With Friends|</label>
+        <span>Low|</span>
+    <span>Due: <time datetime="2027-02-30">30 Feb 2026</time></span> </li>
+<div class="buttons flex gap-4">
+    <button class="border border-black p-1 rounded-xl bg-gray-300 hover:bg-gray-400">Edit</button>
+<button class="border border-black p-1 rounded-xl bg-red-900 text-white hover:bg-red-400">Delete</button>
+
+</div>
+        </ol>
+          <ol>
+            <li><input type="checkbox">
+                  <label for="">Home Work|</label>
+        <span>Medium|</span>
+    <span>Due: <time datetime="2026-12-30">30 Dec 2026</time></span> </li>
+<div class="buttons flex gap-4">
+    <button class="border border-black p-1 rounded-xl bg-gray-300 hover:bg-gray-400">Edit</button>
+<button class="border border-black p-1 rounded-xl bg-red-900 text-white hover:bg-red-400">Delete</button>
+
+</div>
+        </ol>
+          <ol>
+            <li><input type="checkbox">
+                      <label for="">Study For Exam|</label>
+        <span>High|</span>
+    <span>Due: <time datetime="2027-01-05">05 Jan 2027</time></span> </li>
+<div class="buttons flex gap-4">
+    <button class="border border-black p-1 rounded-xl bg-gray-300 hover:bg-gray-400">Edit</button>
+<button class="border border-black p-1 rounded-xl bg-red-900 text-white hover:bg-red-400">Delete</button>
+
+</div>
+        </ol>
+          <ol>
+            <li><input type="checkbox">
+                      <label for="">Groccery Lists|</label>
+        <span>Low|</span>
+    <span>Due: <time datetime="2027-01-10">10 Jec 2027</time></span> </li>
+<div class="buttons flex gap-4">
+    <button class="border border-black p-1 rounded-xl bg-gray-300 hover:bg-gray-400">Edit</button>
+<button class="border border-black p-1 rounded-xl bg-red-900 text-white hover:bg-red-400">Delete</button>
+
+</div>
+        </ol>
+          <ol>
+            <li><input type="checkbox">
+                      <label for="">Meetings|</label>
+        <span>High|</span>
+    <span>Due: <time datetime="2027-01-30">30 Jan 2027</time></span> </li>
+<div class="buttons flex gap-4">
+    <button class="border border-black p-1 rounded-xl bg-gray-300 hover:bg-gray-400">Edit</button>
+<button class="border border-black p-1 rounded-xl bg-red-900 text-white hover:bg-red-400">Delete</button>
+
+</div>
+        </ol>
+      </div>
+     
+    </section>
+
+    </main>
+  </body>
+</html>
